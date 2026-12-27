@@ -1,0 +1,14 @@
+# Salidas de compilación
+/target/
+
+# Artefactos locales de pruebas y depuración
+.scratch/
+*.log
+
+# Metadatos de herramientas
+.codewhale/
+
+# Editores y sistema
+*.swp
+*~
+.DS_Store
